@@ -1,0 +1,71 @@
+/*style générale */
+body{background-color: rgb(1, 16, 29) ;font-family: Verdana, Geneva, Tahoma, sans-serif;margin: 20px;}
+/*style du titre */
+h1 {color: #8fc7e7 ;text-align: center;}
+/* style paragraphes */
+p{color: #a3b8d1;font-size: 20  px;}
+h2{color: hsl(210, 73%, 76%);font-size: 20px;}
+h3{ print-color-adjust: exact; font-size: 15px;}
+        h4{color: hsl(210, 10%, 65%) ;font-size: 15px;border-radius: 10px; padding: 5px;}
+        .container{ display: flex;/*archive Flexbox*/ gap: 20px;/*Espace entre colonnes*/max-width: 1200px;margin: auto; padding:white ;}
+        .gauche{ background: linear-gradient(135deg),rgb(133, 174, 201),rgb(133, 174, 201);}
+        .droite{background: linear-gradient(135deg,rgb(133, 174, 201),rgb(133, 174, 201));}
+
+
+
+.container {  display: flex; justify-content: center; /* centre horizontalement */ align-items: center; /* centre verticalement */ height: 20vh; /* occupe toute la hauteur */ } 
+.text {  padding: 10px; flex: 1; /* occupe l’espace à gauche */ text-align: left; /* texte aligné à gauche */ padding: 20px; box-sizing: border-box;} 
+.image {   flex: 1; /* occupe l’espace à droite */ display: flex; justify-content: center; /* centre l’image dans sa colonne */ } 
+img {   width: 200px; height: 200px; border-radius: 50%; /* rend la bordure circulaire */ border: 5px solid #333; /* épaisseur et couleur de la bordure */ object-fit: cover; /* ajuste l’image dans le cercle */ } 
+.text{ display: flexbox; 
+    margin-left: 10%;
+    width: 50%;
+    border-radius: 20%;
+    border: 5px solid rgb(195, 211, 218) 2px  ;box-shadow: #55646c;
+height: 200PX;text-align: center;}
+.carre { width: 1000px; height: 150px; border: 2px solid rgb(2, 10, 28); display: flex; align-items: center; justify-content: center; }
+
+
+
+
+.case1{width: 400px; ; height:  350px;border: 2px solid  #020507;display:flexbox;justify-content: space-around;align-items: center;text-align: left;
+font-size: 20px;background-color: rgb(1, 16, 29);margin: 10px;border-radius: 10px;word-spacing: 8px ;
+
+}
+
+.case2{width:350px; ; height:  22 0px;border: 2px solid #020507;display:flexbox;justify-content: space-around;align-items: center;text-align: left;
+font-size: 20px;background-color: rgb(1, 16, 29);margin: 10px;border-radius: 10px;word-spacing: 8px;
+
+}
+
+.case3{width:350px; ; height:  200px;border: 2px solid #020507;display:flexbox;justify-content: space-around;align-items: center;text-align: left;
+font-size: 20px;background-color: rgb(1, 16, 29);margin: 10px;border-radius: 10px;word-spacing: 8px;
+
+}
+
+.case4{width:350px; ; height:  200px;border: 2px solid #020507;display:flexbox;justify-content: space-around;align-items: center;text-align: left;
+font-size: 20px;background-color: rgb(1, 16, 29);margin: 10px;border-radius: 10px;word-spacing: 8px;
+
+}
+
+.case5{width:350px; ; height:  200px;border: 2px solid #020507;display:flexbox;justify-content: space-around;align-items: center;text-align: left;
+font-size: 20px;background-color: rgb(1, 16, 29);margin: 10px;border-radius: 10px;word-spacing: 8px;
+
+}
+
+.case6{width:450px; ; height:  200px;border: 2px solid #020507;display:flexbox;justify-content: space-around;align-items: center;text-align: left;
+font-size: 20px;background-color: rgb(1, 16, 29);margin: 10px;border-radius: 10px;word-spacing: 8px;
+}
+.case7{width:450px; ; height:  405px;border: 2px solid #020507;display:flexbox;justify-content: space-around;align-items: center;text-align: left;
+font-size: 20px;background-color: rgb(1, 16, 29);margin: 10px;border-radius: 10px;word-spacing: 5px;overflow: hidden;font-size: smaller;
+}
+
+
+
+
+
+
+
+.top{ display: grid;grid-template-columns: repeat(3.08px);gap: 50px; gap:10px ;justify-content: start;
+
+}
